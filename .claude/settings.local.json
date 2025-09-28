@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/29868/Downloads/FigmaPrototype/styles/**)",
+      "Read(//c/Users/29868/Downloads/FigmaPrototype/components/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
